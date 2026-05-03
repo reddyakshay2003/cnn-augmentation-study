@@ -1,0 +1,17 @@
+# Exclude datasets to save space and avoid GitHub limits
+data/
+
+# Exclude all JSON results from individual experiments
+results/*.json
+
+# Exclude the summary CSV files
+results/*.csv
+
+# Exclude all generated plots and figures
+results/plots/
+
+# Exclude Python byte code and cache
+__pycache__/
+*.py[cod]
+
+venv/
